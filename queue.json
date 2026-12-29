@@ -1,12 +1,12 @@
 {
  "about": "Level Up Era posting queue. Each episode posts once per channel. A post already in Buffer is recognised by its text starting with 'Tyler Ep. N |'.",
  "app_lines": {
-  "ac": "the app is Aura Check — free on the App Store. scan your cologne and find the dupe 🧴",
+  "ac": "the app is the Aura Check cologne scanner — free on the App Store. scan your cologne and find the dupe 🧴",
   "fs": "the app is First Shift — free on the App Store. it tailors your resume to every job 📄",
   "pq": "the app is Price IQ — coming soon to the App Store. 5 price rounds a day 💸"
  },
  "ig_comment_app": {
-  "ac": "Aura Check is free on the App Store, search 'Aura Check'",
+  "ac": "the Aura Check cologne scanner is free on the App Store, link in bio",
   "fs": "First Shift is free on the App Store, search 'First Shift'",
   "pq": "Price IQ is coming soon to the App Store"
  },
